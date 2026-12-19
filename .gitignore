@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Protect private CAD studio files & AutoCAD lock/backup files
+*.dwg
+*.bak
+*.dwl
+*.dwl2
+*.sv$
+*.dxf
+!examples/sample_mixed_dev.dxf
+
+# Local audit outputs
+audit_output/
+sample_output/
+*.pdf
+*.xlsx
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/

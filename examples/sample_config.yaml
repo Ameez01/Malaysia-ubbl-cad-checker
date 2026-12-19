@@ -1,0 +1,49 @@
+project_name: "Sample Malaysian Mixed-Use Development"
+state: "selangor"  # selangor | kuala_lumpur | penang | johor | other_peninsular
+jurisdiction_verified: true
+sprinklered: true
+bs8414_cladding_specified: false
+
+# Finished Floor Levels in metres (negative = basement, positive = above road datum)
+floor_levels_m: [-2.0, 1.0, 5.0, 8.2, 11.4, 14.6, 17.8, 21.0]
+
+# Layer keyword matching (case-insensitive substring match)
+layers:
+  site_boundary: ["SITE", "BOUNDARY"]
+  footprint: ["FOOTPRINT", "BLDG", "BUILDING"]
+  cores: ["CORE", "STAIR"]
+  parking: ["PARKING", "BAY"]
+
+# Standard staircase & vertical core geometry
+core_spec:
+  tread_mm: 255.0
+  flight_width_mm: 1100.0
+  landing_mm: 900.0
+  exit_door_clear_mm: 950.0
+  door_swings_direction_of_escape: false
+  has_smoke_lobby: false
+  ff_access_lobby_m2: 0.0
+
+carpark:
+  ramp_straight_run_m: 12.0
+  ramp_rise_m: 3.0
+  aisle_width_m: 5.5
+  total_bays: 120
+  oku_bays_provided: 0
+
+oku:
+  has_1_12_ramps: false
+  has_oku_toilets: false
+
+utilities:
+  has_fcc: false
+  has_fire_pump_room: false
+  has_tnb_substation: false
+  has_refuse_chamber: false
+  has_spah_tank: false
+  has_osd_tank: false
+  has_ms1525_ottv: false
+
+structure:
+  typical_bay_x_m: 7.5
+  typical_bay_y_m: 16.5

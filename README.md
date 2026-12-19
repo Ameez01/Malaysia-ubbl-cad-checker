@@ -20,25 +20,25 @@ Produces:
 
 ---
 
-## 3 Ways Your Colleagues Can Use It
+## Getting Started (3 Ways to Use)
 
-### 1. Zero-Install Web App (Streamlit)
-Deploy this repository directly on [Streamlit Community Cloud](https://streamlit.io/cloud) (point to `app.py`), or run locally:
+### 1. Interactive Web App (Streamlit)
+Run the drag-and-drop browser interface locally, or deploy it directly on [Streamlit Community Cloud](https://streamlit.io/cloud) (pointing to `app.py`):
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
 ```
-Upload any `.dxf` exported from AutoCAD / Revit / Rhino (or click **built-in synthetic demo DXF**), enter floor-to-floor levels and core specs, and download the A3 PDF Atlas + Excel scorecard in seconds.
+Upload any `.dxf` exported from AutoCAD, Revit, or Rhino (or try the **built-in demo DXF**), enter your floor-to-floor levels and core specifications, and download your A3 PDF Atlas and Excel scorecard in seconds.
 
 ### 2. Command-Line Tool (`.dxf` or `.dwg`)
 ```bash
 pip install -r requirements.txt
-python ubbl_check.py examples/sample_mixed_dev.dxf --config examples/sample_config.yaml --out ./sample_output
+python ubbl_check.py examples/sample_mixed_dev.dxf --config examples/sample_config.yaml --out ./audit_output
 ```
-> **Note on `.dwg` files:** On Windows with AutoCAD installed, `ubbl_check.py` automatically creates a read-only copy and converts `.dwg -> .dxf` via headless `accoreconsole.exe` without touching your open AutoCAD session. On macOS/Linux (or machines without AutoCAD), export `.dxf` first (AutoCAD / Revit / Rhino / ODA File Converter).
+> **Note on `.dwg` files:** On Windows with AutoCAD installed, `ubbl_check.py` automatically creates a read-only copy and converts `.dwg -> .dxf` via headless `accoreconsole.exe` without disturbing any open AutoCAD session. On macOS, Linux, or machines without AutoCAD, export your drawing to `.dxf` first (via AutoCAD, Revit, Rhino, or ODA File Converter).
 
-### 3. AI Agent Skill (Best for Unsorted Studio DWGs!)
-Copy `.agents/skills/malaysia-ubbl-cad-auditor/` into your project or global `.agents/skills/` folder. Any AI coding agent supporting `SKILL.md` can then audit messy, unsorted architectural DWGs, map each parcel's exact parking layout, and propose clash-free isolated structural grids automatically.
+### 3. AI Agent Skill (Best for Unsorted Architectural DWGs)
+Copy `.agents/skills/malaysia-ubbl-cad-auditor/` into your project or global `.agents/skills/` directory. Any AI coding agent that supports `SKILL.md` can then inspect unsorted architectural DWGs, map parking layouts, run UBBL 2021 compliance audits, and propose clash-free structural grids automatically.
 
 ---
 
